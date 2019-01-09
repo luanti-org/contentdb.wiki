@@ -1,6 +1,4 @@
-**
-DO NOT USE THIS IN PRODUCTION!
-**
+# DO NOT USE THIS IN PRODUCTION!
 
 
 1. First create a Python virtual env:
