@@ -1,5 +1,7 @@
 # DO NOT USE THIS IN PRODUCTION!
 
+## Note: this no longer works, since fulltext search was added - which depends on PostgreSQL
+
 
 1. First create a Python virtual env:
 
