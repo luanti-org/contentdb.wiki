@@ -1,3 +1,6 @@
+Docker is the recommended way to develop and deploy ContentDB. This will be updated in the future to suit both usecases.
+
+
 1. Install `docker` and `docker-compose`.
    
        sudo apt install docker-ce docker-compose
