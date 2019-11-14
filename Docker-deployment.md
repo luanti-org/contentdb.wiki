@@ -1,5 +1,4 @@
-Docker is the recommended way to develop and deploy ContentDB. This will be updated in the future to suit both usecases.
-
+Docker is the recommended way to develop and deploy ContentDB.
 
 1. Install `docker` and `docker-compose`.
    
@@ -15,7 +14,7 @@ Docker is the recommended way to develop and deploy ContentDB. This will be upda
        POSTGRES_USER=contentdb
        POSTGRES_PASSWORD=password
        POSTGRES_DB=contentdb
-       FLASK_CONFIG=../config.cfg
+       FLASK_DEBUG=1
 
 6. Fill out `config.cfg`
     1. Set `SERVER_NAME` to "localhost:5123" if you will be connecting locally, ie: for development
