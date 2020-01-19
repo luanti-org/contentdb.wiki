@@ -1,0 +1,15 @@
+## Setting up Linting
+
+
+* Install the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+	* Click no to installing pylint
+* Set up a virtual env
+	* Replace `psycopg2` with `psycopg2_binary` in requirements.txt
+	* `python3 -m venv env`
+	* Click yes to prompt to select virtual env for workspace
+	* Click yes to any prompts about installing pylint
+	* `source env/bin/activate`
+	* `pip install -r requirements`
+	* `pip install pylint` (if a prompt didn't appear)
+	* Replace `psycopg2_binary` with `psycopg2` in requirements.txt
+* Install the [Docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
