@@ -1,6 +1,6 @@
 ## Setting up Linting
 
-
+* (optional) Install the [Docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 * Install the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 	* Click no to installing pylint
 * Set up a virtual env
@@ -12,7 +12,6 @@
 	* `pip install -r requirements`
 	* `pip install pylint` (if a prompt didn't appear)
 	* Replace `psycopg2_binary` with `psycopg2` in requirements.txt
-* Install the [Docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 
 ## Material Icon Folder Designations
 
