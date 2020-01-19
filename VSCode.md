@@ -11,7 +11,7 @@
 	* `source env/bin/activate`
 	* `pip install -r requirements`
 	* `pip install pylint` (if a prompt didn't appear)
-	* Replace `psycopg2_binary` with `psycopg2` in requirements.txt
+	* Undo changes to requirements.txt
 
 ## Material Icon Folder Designations
 
